@@ -1,0 +1,7 @@
+.DS_Store
+*.token
+*.log
+.env
+settings.json
+*.bak
+__pycache__/
