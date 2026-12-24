@@ -32,6 +32,9 @@ Allow an IP: edit the `@blocked not client_ip` line in `~/.config/ai-proxy/Caddy
 `t3/` holds settings and keybindings. Copy them to `~/.t3/userdata/` while T3 Code is closed.
 
 ## Hermes
-`hermes/setup.sh` installs Hermes Agent on the local Qwen4. `hermes/chat_todos.py` reads new WhatsApp
-messages (read-only) and adds to-dos to the Reminders list "From chats".
+`hermes/setup.sh` installs Hermes Agent on the local Qwen4. 
+- `hermes/jci_tasks.py`: tasks from the JCI board group go to the Reminders list "Bestuur JCI" (every 2 hours).
+- `hermes/open_loops.py`: direct chats waiting on me for 3 to 45 days go to Telegram, with chat links (08:10).
+
+Both only read WhatsApp and only use the local model. `--preview 14` shows results without saving.
 Never commit `~/.wacli` or `~/.hermes/.env`: they hold the WhatsApp session and keys.
