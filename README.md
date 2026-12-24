@@ -27,3 +27,6 @@ Allow an IP: edit the `@blocked not client_ip` line in `~/.config/ai-proxy/Caddy
 |---|---|---|
 | Qwen4 35B 6-bit | 147 tok/s | 258 tok/s |
 | TranslateGemma 27B 8-bit | 17 tok/s | 51 tok/s |
+
+## T3 Code
+`t3/` holds settings and keybindings. Copy them to `~/.t3/userdata/` while T3 Code is closed.
