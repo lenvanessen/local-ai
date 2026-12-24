@@ -16,7 +16,8 @@ hermes config set model.base_url http://127.0.0.1:8000/v1
 hermes config set model.default Qwen4-35B-A3B-oQ6e-mtp
 hermes config set model.key_env OMLX_API_KEY
 hermes config set model.context_length 131072
-mkdir -p ~/.hermes/scripts && cp open_loops.py jci_tasks.py ~/.hermes/scripts/
+mkdir -p ~/.hermes/scripts ~/.hermes/skills && cp open_loops.py jci_tasks.py ~/.hermes/scripts/
+cp -R ../skills/whatsapp-feedback ~/.hermes/skills/
 hermes config set platforms.telegram.extra.disable_link_previews true
 hermes cron create "0 8-22/2 * * *" --name jci-bestuur --script jci_tasks.py --no-agent --deliver local --failure-deliver telegram --paused
 hermes cron create "10 8 * * *" --name blijft-liggen --script open_loops.py --no-agent --deliver telegram --no-wrap-response --paused
