@@ -30,3 +30,8 @@ Allow an IP: edit the `@blocked not client_ip` line in `~/.config/ai-proxy/Caddy
 
 ## T3 Code
 `t3/` holds settings and keybindings. Copy them to `~/.t3/userdata/` while T3 Code is closed.
+
+## Hermes
+`hermes/setup.sh` installs Hermes Agent on the local Qwen4. `hermes/chat_todos.py` reads new WhatsApp
+messages (read-only) and adds to-dos to the Reminders list "From chats".
+Never commit `~/.wacli` or `~/.hermes/.env`: they hold the WhatsApp session and keys.
